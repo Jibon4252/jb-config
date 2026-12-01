@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "id": "sample-1",
+  "title": "Title ekhane",
+  "message": "Message ekhane",
+  "min_version": 0,
+  "max_version": 99999,
+  "dismissible": true,
+  "buttons": [
+    { "text": "Telegram", "url": "https://t.me/example" }
+  ]
+}
