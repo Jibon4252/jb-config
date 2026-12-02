@@ -1,10 +1,12 @@
 {
   "enabled": true,
-  "id": "popup-2",
-  "title": "YouTube Premium",
-  "message": "স্বাগতম!\nঅ্যাপটি উপভোগ করুন।",
+  "id": "popup-3",
+  "title": "YTube Notice",
+  "message": "YTube একটি শখের ওপেন-সোর্স প্রজেক্ট, PlayTube-এর ওপর তৈরি।\n\nএই অ্যাপ YouTube বা ক্রিয়েটরদের ক্ষতি করার জন্য নয়। আমরা ক্রিয়েটরদের পরিশ্রমকে সম্মান করি।\n\nযারা YouTube Premium কেনার সামর্থ্য রাখেন না, শুধু তাদের জন্যই এই অ্যাপ, যেন তারাও ব্যাকগ্রাউন্ড প্লে আর বিজ্ঞাপন ছাড়া ভিডিও দেখতে পারেন।\n\nআপনার সামর্থ্য থাকলে দয়া করে Premium কিনুন। এতে ক্রিয়েটররা সরাসরি উপকৃত হন।\n\nএই প্রজেক্টের সাথে YouTube বা Google-এর কোনো সম্পর্ক নেই।",
   "min_version": 0,
   "max_version": 99999,
   "dismissible": true,
-  "buttons": []
+  "buttons": [
+    { "text": "Telegram Channel", "url": "https://t.me/ytube_premium" }
+  ]
 }
