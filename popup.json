@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "id": "test-1",
-  "title": "Test popup",
-  "message": "Popup kaj korche.",
+  "id": "popup-2",
+  "title": "YouTube Premium",
+  "message": "স্বাগতম!\nঅ্যাপটি উপভোগ করুন।",
   "min_version": 0,
   "max_version": 99999,
   "dismissible": true,
