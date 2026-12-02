@@ -1,12 +1,10 @@
 {
-  "enabled": false,
-  "id": "sample-1",
-  "title": "Title ekhane",
-  "message": "Message ekhane",
+  "enabled": true,
+  "id": "test-1",
+  "title": "Test popup",
+  "message": "Popup kaj korche.",
   "min_version": 0,
   "max_version": 99999,
   "dismissible": true,
-  "buttons": [
-    { "text": "Telegram", "url": "https://t.me/example" }
-  ]
+  "buttons": []
 }
